@@ -101,6 +101,25 @@ h2.sec-title::after{content:"";display:block;width:64px;height:4px;background:va
 .card .photo img{width:100%;height:100%;object-fit:cover}
 .card h3{font-size:15px;line-height:1.45;padding:10px 10px 2px;text-align:center;color:var(--ink)}
 .card p{font-size:13px;color:var(--muted);text-align:center;padding:0 8px 12px}
+/* results table */
+.table-wrap{max-width:760px;margin:0 auto;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 3px 12px rgba(43,42,138,.08)}
+.results-table{width:100%;border-collapse:collapse;background:#fff}
+.results-table th{background:var(--blue);color:#fff;font-size:15px;padding:12px 10px;text-align:center}
+.results-table td{padding:11px 10px;text-align:center;font-size:16px;border-top:1px solid var(--line)}
+.results-table tbody tr:nth-child(even){background:var(--soft)}
+.results-table td.num{font-weight:700;color:var(--blue)}
+.results-table td.rate{font-weight:700;color:var(--red)}
+.source{text-align:center;color:var(--muted);font-size:13px;margin-top:14px}
+@media(max-width:639px){
+  .table-wrap{border:none;box-shadow:none;overflow:visible}
+  .results-table,.results-table tbody,.results-table tr,.results-table td{display:block;width:100%}
+  .results-table thead{display:none}
+  .results-table{background:transparent}
+  .results-table tr{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:8px 16px;box-shadow:0 2px 8px rgba(43,42,138,.07)}
+  .results-table td{display:flex;justify-content:space-between;align-items:center;border:none;padding:6px 0;font-size:15px;text-align:right}
+  .results-table td::before{content:attr(data-label);font-weight:700;color:var(--blue);text-align:left}
+  .results-table td:first-child{font-size:17px}
+}
 /* contact */
 .contact{background:var(--blue);color:#fff;text-align:center;padding:36px 0}
 .contact h2{font-size:22px;margin-bottom:14px}
@@ -254,44 +273,6 @@ html.js .fade-in.visible{opacity:1;transform:none}
   </div>
 </section>
 
-<section class="block apply fade-in" id="apply">
-  <div class="wrap">
-    <h2 class="sec-title">ভর্তির জন্য আবেদন করুন</h2>
-    <p class="sec-sub">ফরমটি পূরণ করুন — আমরাই আপনাকে কল দিয়ে ভর্তির বিস্তারিত জানিয়ে দেবো। ভর্তি ফি, থাকা-খাওয়া ও ট্রান্সপোর্টের খরচ ফোনেই জানানো হয়।</p>
-    <form class="apply-form" id="leadForm" novalidate>
-      <div class="field" id="f-guardian">
-        <label for="guardian">অভিভাবকের নাম <span class="req">*</span></label>
-        <input type="text" id="guardian" name="guardian" placeholder="অভিভাবকের নাম লিখুন" autocomplete="name">
-        <span class="err">অভিভাবকের নাম লিখুন।</span>
-      </div>
-      <div class="field" id="f-mobile">
-        <label for="mobile">মোবাইল নম্বর <span class="req">*</span></label>
-        <input type="tel" id="mobile" name="mobile" placeholder="যেমন: 01712-345678" autocomplete="tel" inputmode="numeric">
-        <span class="err">সঠিক ১১ সংখ্যার মোবাইল নম্বর দিন (01 দিয়ে শুরু)।</span>
-      </div>
-      <div class="field" id="f-student">
-        <label for="student">শিক্ষার্থীর নাম <span class="req">*</span></label>
-        <input type="text" id="student" name="student" placeholder="শিক্ষার্থীর নাম লিখুন">
-        <span class="err">শিক্ষার্থীর নাম লিখুন।</span>
-      </div>
-      <div class="field" id="f-class">
-        <label for="sclass">শ্রেণি <span class="req">*</span></label>
-        <input type="text" id="sclass" name="sclass" placeholder="যেমন: ৬ষ্ঠ শ্রেণি">
-        <span class="err">শ্রেণি লিখুন।</span>
-      </div>
-      <div class="field">
-        <label for="comment">মন্তব্য (ঐচ্ছিক)</label>
-        <textarea id="comment" name="comment" placeholder="কিছু জানতে চাইলে লিখুন"></textarea>
-      </div>
-      <button type="submit" class="btn-submit">WhatsApp-এ পাঠান</button>
-      <div class="form-success" id="formSuccess">ধন্যবাদ! WhatsApp-এ আপনার তথ্য পাঠানো হয়েছে — শীঘ্রই আমরা কল দেবো।</div>
-    </form>
-    <div class="apply-alt">
-      <p>অথবা সরাসরি কল করুন</p>
-      <a class="btn btn-red" href="tel:+8801736274180">📞 সরাসরি কল করুন: ০১৭৩৬-২৭৪১৮০</a>
-    </div>
-  </div>
-</section>
 
 <div class="wrap">
 <section class="success fade-in" id="ssc">
@@ -475,6 +456,71 @@ html.js .fade-in.visible{opacity:1;transform:none}
   </div>
 </section>
 </div>
+
+<section class="block fade-in" id="results">
+  <div class="wrap">
+    <h2 class="sec-title">বিগত বছরের সাফল্য</h2>
+    <p class="sec-sub">২০২১–২০২৫: প্রতি বছর ১০০% পাস</p>
+    <div class="table-wrap">
+      <table class="results-table">
+        <thead>
+          <tr><th>সাল</th><th>পরীক্ষা</th><th>পরীক্ষার্থী</th><th>A+</th><th>পাসের হার</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="সাল">২০২৫</td><td data-label="পরীক্ষা">এসএসসি</td><td class="num" data-label="পরীক্ষার্থী">১০৫</td><td class="num" data-label="A+">৪৫</td><td class="rate" data-label="পাসের হার">১০০%</td></tr>
+          <tr><td data-label="সাল">২০২৪</td><td data-label="পরীক্ষা">এসএসসি</td><td class="num" data-label="পরীক্ষার্থী">১১৪</td><td class="num" data-label="A+">৮৯</td><td class="rate" data-label="পাসের হার">১০০%</td></tr>
+          <tr><td data-label="সাল">২০২৪</td><td data-label="পরীক্ষা">এইচএসসি</td><td class="num" data-label="পরীক্ষার্থী">৪০</td><td class="num" data-label="A+">৩৬</td><td class="rate" data-label="পাসের হার">১০০%</td></tr>
+          <tr><td data-label="সাল">২০২৩</td><td data-label="পরীক্ষা">এসএসসি</td><td class="num" data-label="পরীক্ষার্থী">৯৪</td><td class="num" data-label="A+">২৯</td><td class="rate" data-label="পাসের হার">১০০%</td></tr>
+          <tr><td data-label="সাল">২০২৩</td><td data-label="পরীক্ষা">এইচএসসি</td><td class="num" data-label="পরীক্ষার্থী">১৮</td><td class="num" data-label="A+">১৪</td><td class="rate" data-label="পাসের হার">১০০%</td></tr>
+          <tr><td data-label="সাল">২০২২</td><td data-label="পরীক্ষা">এসএসসি</td><td class="num" data-label="পরীক্ষার্থী">১০৭</td><td class="num" data-label="A+">৯০</td><td class="rate" data-label="পাসের হার">১০০%</td></tr>
+          <tr><td data-label="সাল">২০২২</td><td data-label="পরীক্ষা">এইচএসসি</td><td class="num" data-label="পরীক্ষার্থী">২৮</td><td class="num" data-label="A+">২০</td><td class="rate" data-label="পাসের হার">১০০%</td></tr>
+          <tr><td data-label="সাল">২০২১</td><td data-label="পরীক্ষা">এসএসসি</td><td class="num" data-label="পরীক্ষার্থী">১১৭</td><td class="num" data-label="A+">১০১</td><td class="rate" data-label="পাসের হার">১০০%</td></tr>
+          <tr><td data-label="সাল">২০২১</td><td data-label="পরীক্ষা">এইচএসসি</td><td class="num" data-label="পরীক্ষার্থী">২৩</td><td class="num" data-label="A+">২০</td><td class="rate" data-label="পাসের হার">১০০%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="source">তথ্যসূত্র: বিদ্যালয়ের প্রসপেক্টাস</p>
+  </div>
+</section>
+
+<section class="block apply fade-in" id="apply">
+  <div class="wrap">
+    <h2 class="sec-title">ভর্তির জন্য আবেদন করুন</h2>
+    <p class="sec-sub">ফরমটি পূরণ করুন — আমরাই আপনাকে কল দিয়ে ভর্তির বিস্তারিত জানিয়ে দেবো। ভর্তি ফি, থাকা-খাওয়া ও ট্রান্সপোর্টের খরচ ফোনেই জানানো হয়।</p>
+    <form class="apply-form" id="leadForm" novalidate>
+      <div class="field" id="f-guardian">
+        <label for="guardian">অভিভাবকের নাম <span class="req">*</span></label>
+        <input type="text" id="guardian" name="guardian" placeholder="অভিভাবকের নাম লিখুন" autocomplete="name">
+        <span class="err">অভিভাবকের নাম লিখুন।</span>
+      </div>
+      <div class="field" id="f-mobile">
+        <label for="mobile">মোবাইল নম্বর <span class="req">*</span></label>
+        <input type="tel" id="mobile" name="mobile" placeholder="যেমন: 01712-345678" autocomplete="tel" inputmode="numeric">
+        <span class="err">সঠিক ১১ সংখ্যার মোবাইল নম্বর দিন (01 দিয়ে শুরু)।</span>
+      </div>
+      <div class="field" id="f-student">
+        <label for="student">শিক্ষার্থীর নাম <span class="req">*</span></label>
+        <input type="text" id="student" name="student" placeholder="শিক্ষার্থীর নাম লিখুন">
+        <span class="err">শিক্ষার্থীর নাম লিখুন।</span>
+      </div>
+      <div class="field" id="f-class">
+        <label for="sclass">শ্রেণি <span class="req">*</span></label>
+        <input type="text" id="sclass" name="sclass" placeholder="যেমন: ৬ষ্ঠ শ্রেণি">
+        <span class="err">শ্রেণি লিখুন।</span>
+      </div>
+      <div class="field">
+        <label for="comment">মন্তব্য (ঐচ্ছিক)</label>
+        <textarea id="comment" name="comment" placeholder="কিছু জানতে চাইলে লিখুন"></textarea>
+      </div>
+      <button type="submit" class="btn-submit">WhatsApp-এ পাঠান</button>
+      <div class="form-success" id="formSuccess">ধন্যবাদ! WhatsApp-এ আপনার তথ্য পাঠানো হয়েছে — শীঘ্রই আমরা কল দেবো।</div>
+    </form>
+    <div class="apply-alt">
+      <p>অথবা সরাসরি কল করুন</p>
+      <a class="btn btn-red" href="tel:+8801736274180">📞 সরাসরি কল করুন: ০১৭৩৬-২৭৪১৮০</a>
+    </div>
+  </div>
+</section>
 
 <section class="block fade-in" id="faq">
   <div class="wrap">
