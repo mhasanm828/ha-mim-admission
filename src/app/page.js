@@ -12,6 +12,8 @@ import {
   PHONE_MAIN_TEL,
   ADDRESS,
   WA_URL,
+  PRINCIPAL_NAME,
+  PRINCIPAL_TEASER,
   asset,
   students,
 } from '../lib/data';
@@ -108,6 +110,26 @@ export default function HomePage() {
           <p className="teaser-more">
             <Link className="btn btn-blue" href="/success">
               সব সাফল্য দেখুন →
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="block fade-in principal-teaser" id="principal-teaser">
+        <div className="wrap">
+          <h2 className="sec-title">অধ্যক্ষের বাণী</h2>
+          <img
+            className="principal-photo"
+            src={asset('/assets/principal.jpg')}
+            alt={`অধ্যক্ষ ${PRINCIPAL_NAME}`}
+          />
+          <p className="principal-teaser-name">
+            {PRINCIPAL_NAME} — অধ্যক্ষ
+          </p>
+          <p className="principal-teaser-text">{PRINCIPAL_TEASER}</p>
+          <p className="teaser-more">
+            <Link className="btn btn-blue" href="/principal">
+              পুরোটা পড়ুন →
             </Link>
           </p>
         </div>

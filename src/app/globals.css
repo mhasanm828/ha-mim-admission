@@ -195,6 +195,7 @@ html.js .fade-in.visible{opacity:1;transform:none}
 .contact-strip h2{font-size:20px;margin-bottom:6px}
 .contact-strip p{font-size:15px;line-height:1.8}
 .contact-strip a{color:#fff;font-weight:700}
+.contact-strip a.btn-white{color:var(--blue)}
 /* contact page */
 .contact-cards{display:grid;gap:14px;grid-template-columns:1fr;margin-bottom:8px}
 .contact-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 3px 12px rgba(43,42,138,.08)}
@@ -234,4 +235,20 @@ html.js .fade-in.visible{opacity:1;transform:none}
 @media(min-width:640px){
   .contact-cards{grid-template-columns:repeat(3,1fr)}
   .hamburger{display:none}
+}
+
+/* ---- v4.2: principal's message ---- */
+.principal-head{text-align:center;margin-bottom:22px}
+.principal-photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid var(--blue);margin:0 auto 12px;box-shadow:0 6px 20px rgba(43,42,138,.25)}
+.principal-name{font-size:20px;font-weight:700;color:var(--blue)}
+.principal-title{color:var(--red);font-weight:700;font-size:16px}
+.principal-msg{max-width:760px;margin:0 auto}
+.principal-msg p{font-size:16px;line-height:1.9;margin-bottom:16px}
+.principal-sign{text-align:right;max-width:760px;margin:10px auto 0;font-weight:700;color:var(--blue);font-size:17px;line-height:1.6}
+.principal-teaser{text-align:center}
+.principal-teaser .principal-photo{width:120px;height:120px}
+.principal-teaser-name{font-weight:700;color:var(--blue);font-size:17px;margin-bottom:10px}
+.principal-teaser-text{max-width:680px;margin:0 auto;font-size:16px;line-height:1.8}
+@media(min-width:640px){
+  .principal-msg p{text-align:justify}
 }

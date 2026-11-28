@@ -12,6 +12,7 @@ const NAV = [
   { href: '/results', label: 'রেজাল্ট' },
   { href: '/apply', label: 'আবেদন করুন' },
   { href: '/contact', label: 'যোগাযোগ' },
+  { href: '/principal', label: 'অধ্যক্ষের বাণী' },
 ];
 
 export default function Header() {

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ADDRESS, PHONE_MAIN, PHONE_MAIN_TEL, PHONE_2, PHONE_3, SITE_URL, MAP_URL, WA_URL, FB_URL } from '../../lib/data';
+import { ADDRESS, PHONE_MAIN, PHONE_MAIN_TEL, PHONE_2, PHONE_3, SITE_URL, MAP_URL, WA_URL, FB_URL, EIIN_CODE, SCHOOL_CODE, COLLEGE_CODE } from '../../lib/data';
 
 export const metadata = {
   title: 'যোগাযোগ | লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ',
@@ -31,6 +31,16 @@ export default function ContactPage() {
               <a href="tel:+8801757614106">{PHONE_2}</a>
               <br />
               <a href="tel:+8801741626047">{PHONE_3}</a>
+            </p>
+          </div>
+          <div className="contact-card">
+            <h3>প্রতিষ্ঠান কোড</h3>
+            <p>
+              EIIN: {EIIN_CODE}
+              <br />
+              স্কুল কোড: {SCHOOL_CODE}
+              <br />
+              কলেজ কোড: {COLLEGE_CODE}
             </p>
           </div>
           <div className="contact-card">
