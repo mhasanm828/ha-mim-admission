@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ — ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে</title>
 <meta name="description" content="লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ, লালমোহন, ভোলা। ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে। SSC ২০২৬: ১০০% পাস, ২৫ জন A+। HSC ২০২৬: ভোলা জেলায় ১ম। যোগাযোগ: ০১৭৩৬-২৭৪১৮০।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mhasanm828.github.io/ha-mim-admission/">
+<meta property="og:title" content="লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ — ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে">
+<meta property="og:description" content="লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ, লালমোহন, ভোলা। ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে। SSC ২০২৬: ১০০% পাস, ২৫ জন A+। HSC ২০২৬: ভোলা জেলায় ১ম। ফরম পূরণ করুন — আমরাই আপনাকে কল দেবো।">
+<meta property="og:image" content="https://mhasanm828.github.io/ha-mim-admission/assets/slider/slide-01.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -81,7 +86,40 @@ h2.sec-title{font-size:22px;color:var(--blue);text-align:center;line-height:1.5;
 .contact .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
 .btn-white{background:#fff;color:var(--blue)}
 footer{text-align:center;padding:18px 12px;color:var(--muted);font-size:14px}
+/* lead form */
+.apply{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.apply-form{background:#fff;border:2px solid var(--blue);border-radius:14px;padding:24px 20px;max-width:640px;margin:0 auto}
+.apply-form .field{margin-bottom:16px}
+.apply-form label{display:block;font-weight:700;color:var(--blue);margin-bottom:6px;font-size:15px}
+.apply-form label .req{color:var(--red)}
+.apply-form input,.apply-form textarea{width:100%;font-family:inherit;font-size:16px;padding:11px 13px;border:1.5px solid #c9cde8;border-radius:10px;background:#fff;color:var(--ink)}
+.apply-form input:focus,.apply-form textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(43,42,138,.15)}
+.apply-form textarea{resize:vertical;min-height:84px}
+.apply-form .err{display:none;color:var(--red);font-size:13px;font-weight:600;margin-top:5px}
+.apply-form .field.invalid input{border-color:var(--red)}
+.apply-form .field.invalid .err{display:block}
+.btn-submit{width:100%;border:none;cursor:pointer;background:var(--red);color:#fff;font-family:inherit;font-weight:700;font-size:18px;padding:13px 26px;border-radius:999px}
+.btn-submit:hover{background:#a80e20}
+.apply-alt{text-align:center;margin-top:16px}
+.apply-alt p{color:var(--muted);font-size:15px;margin-bottom:10px}
+.form-success{display:none;background:#e7f8ee;border:1.5px solid var(--green);color:#0d6b34;border-radius:12px;padding:16px;text-align:center;font-weight:600;margin-top:18px}
+.form-success.show{display:block}
+/* faq */
+.faq{max-width:760px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq summary{cursor:pointer;font-weight:700;color:var(--blue);font-size:16px;padding:15px 18px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;font-size:20px;line-height:1;color:var(--red)}
+.faq details[open ] summary::after{content:"–"}
+.faq details p{padding:0 18px 16px;color:var(--ink);font-size:15px}
+/* sticky mobile call bar */
+.sticky-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -3px 14px rgba(0,0,0,.18)}
+.sticky-bar a{flex:1;text-align:center;font-weight:700;font-size:17px;padding:14px 8px;color:#fff}
+.sticky-bar a.bar-call{background:var(--red)}
+.sticky-bar a.bar-apply{background:var(--blue)}
+@media(max-width:639px){body{padding-bottom:64px}}
 @media(min-width:640px){
+  .sticky-bar{display:none}
   .grid{grid-template-columns:repeat(3,1fr)}
   .stats-in{grid-template-columns:repeat(4,1fr)}
   .hero h1{font-size:32px}
@@ -155,6 +193,45 @@ footer{text-align:center;padding:18px 12px;color:var(--muted);font-size:14px}
         <li>✓ আবাসিক সুবিধা</li>
         <li>✓ নিয়মিত অভিভাবক সভা</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block apply" id="apply">
+  <div class="wrap">
+    <h2 class="sec-title">ভর্তির জন্য আবেদন করুন</h2>
+    <p class="sec-sub">ফরমটি পূরণ করুন — আমরাই আপনাকে কল দিয়ে ভর্তির বিস্তারিত জানিয়ে দেবো। ভর্তি ফি, থাকা-খাওয়া ও ট্রান্সপোর্টের খরচ ফোনেই জানানো হয়।</p>
+    <form class="apply-form" id="leadForm" novalidate>
+      <div class="field" id="f-guardian">
+        <label for="guardian">অভিভাবকের নাম <span class="req">*</span></label>
+        <input type="text" id="guardian" name="guardian" placeholder="অভিভাবকের নাম লিখুন" autocomplete="name">
+        <span class="err">অভিভাবকের নাম লিখুন।</span>
+      </div>
+      <div class="field" id="f-mobile">
+        <label for="mobile">মোবাইল নম্বর <span class="req">*</span></label>
+        <input type="tel" id="mobile" name="mobile" placeholder="যেমন: 01712-345678" autocomplete="tel" inputmode="numeric">
+        <span class="err">সঠিক ১১ সংখ্যার মোবাইল নম্বর দিন (01 দিয়ে শুরু)।</span>
+      </div>
+      <div class="field" id="f-student">
+        <label for="student">শিক্ষার্থীর নাম <span class="req">*</span></label>
+        <input type="text" id="student" name="student" placeholder="শিক্ষার্থীর নাম লিখুন">
+        <span class="err">শিক্ষার্থীর নাম লিখুন।</span>
+      </div>
+      <div class="field" id="f-class">
+        <label for="sclass">শ্রেণি <span class="req">*</span></label>
+        <input type="text" id="sclass" name="sclass" placeholder="যেমন: ৬ষ্ঠ শ্রেণি">
+        <span class="err">শ্রেণি লিখুন।</span>
+      </div>
+      <div class="field">
+        <label for="comment">মন্তব্য (ঐচ্ছিক)</label>
+        <textarea id="comment" name="comment" placeholder="কিছু জানতে চাইলে লিখুন"></textarea>
+      </div>
+      <button type="submit" class="btn-submit">WhatsApp-এ পাঠান</button>
+      <div class="form-success" id="formSuccess">ধন্যবাদ! WhatsApp-এ আপনার তথ্য পাঠানো হয়েছে — শীঘ্রই আমরা কল দেবো।</div>
+    </form>
+    <div class="apply-alt">
+      <p>অথবা সরাসরি কল করুন</p>
+      <a class="btn btn-red" href="tel:+8801736274180">📞 সরাসরি কল করুন: ০১৭৩৬-২৭৪১৮০</a>
     </div>
   </div>
 </section>
@@ -339,6 +416,33 @@ footer{text-align:center;padding:18px 12px;color:var(--muted);font-size:14px}
 </section>
 </div>
 
+<section class="block" id="faq">
+    <p class="sec-sub">ভর্তি সম্পর্কে সাধারণ প্রশ্নের উত্তর</p>
+    <div class="faq">
+      <details>
+        <summary>২০২৭ শিক্ষাবর্ষে ভর্তি কি চলছে?</summary>
+        <p>হ্যাঁ, ভর্তি চলছে। বিস্তারিত জানতে কল করুন: ০১৭৩৬-২৭৪১৮০।</p>
+      </details>
+      <details>
+        <summary>ভর্তি ফি কত?</summary>
+        <p>ফি ও বিস্তারিত জানতে কল করুন — ফোনেই জানানো হয়।</p>
+      </details>
+      <details>
+        <summary>কোন কোন শ্রেণিতে ভর্তি নেওয়া হচ্ছে?</summary>
+        <p>শ্রেণি ও আসন সম্পর্কে জানতে কল করুন।</p>
+      </details>
+      <details>
+        <summary>আবাসিক সুবিধা কি আছে?</summary>
+        <p>হ্যাঁ, আবাসিক সুবিধা আছে।</p>
+      </details>
+      <details>
+        <summary>স্কুলটি কোথায়?</summary>
+        <p>৮নং ওয়ার্ড, লালমোহন পৌরসভা, লালমোহন, ভোলা।</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="contact">
   <div class="wrap">
     <h2>যোগাযোগ</h2>
@@ -348,6 +452,7 @@ footer{text-align:center;padding:18px 12px;color:var(--muted);font-size:14px}
     <div class="btns">
       <a class="btn btn-red" href="tel:+8801736274180">📞 কল করুন</a>
       <a class="btn btn-wa" href="https://wa.me/8801736274180" target="_blank" rel="noopener">WhatsApp করুন</a>
+      <a class="btn btn-white" href="https://www.google.com/maps/search/?api=1&amp;query=Lalmohan+Ha-Mim+Residential+School+and+College+Lalmohan+Bhola" target="_blank" rel="noopener">🗺️ ম্যাপে দেখুন</a>
     </div>
   </div>
 </section>
@@ -355,6 +460,11 @@ footer{text-align:center;padding:18px 12px;color:var(--muted);font-size:14px}
 <footer>
   লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ &nbsp;•&nbsp; EIIN: 130678 &nbsp;•&nbsp; প্রতিষ্ঠিত ২০০৫
 </footer>
+
+<nav class="sticky-bar" aria-label="দ্রুত যোগাযোগ">
+  <a class="bar-call" href="tel:+8801736274180">📞 কল করুন</a>
+  <a class="bar-apply" href="#apply">✎ আবেদন করুন</a>
+</nav>
 
 <script>
 var slides=document.querySelectorAll('.slide'),dotsBox=document.getElementById('dots'),cur=0,timer;
@@ -368,6 +478,44 @@ var sx=0;
 var sl=document.getElementById('slider');
 sl.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
 sl.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){go(dx<0?1:-1);}},{passive:true});
+
+/* lead form: validate, then send via WhatsApp (no backend) */
+(function(){
+  var form=document.getElementById('leadForm');
+  if(!form) return;
+  function mark(id,ok){document.getElementById(id).classList.toggle('invalid',!ok);return ok;}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var guardian=document.getElementById('guardian').value.trim();
+    var mobile=document.getElementById('mobile').value.replace(/[\s\-]/g,'').trim();
+    var student=document.getElementById('student').value.trim();
+    var sclass=document.getElementById('sclass').value.trim();
+    var comment=document.getElementById('comment').value.trim();
+    var ok=true;
+    ok=mark('f-guardian',guardian.length>0)&&ok;
+    ok=mark('f-mobile',/^01[3-9]\d{8}$/.test(mobile))&&ok;
+    ok=mark('f-student',student.length>0)&&ok;
+    ok=mark('f-class',sclass.length>0)&&ok;
+    if(!ok) return;
+    var lines=[
+      'ভর্তির আবেদন — লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ',
+      'অভিভাবকের নাম: '+guardian,
+      'মোবাইল: '+mobile,
+      'শিক্ষার্থীর নাম: '+student,
+      'শ্রেণি: '+sclass
+    ];
+    if(comment) lines.push('মন্তব্য: '+comment);
+    var url='https://wa.me/8801736274180?text='+encodeURIComponent(lines.join('\n'));
+    window.open(url,'_blank');
+    document.getElementById('formSuccess').classList.add('show');
+    form.reset();
+  });
+  ['guardian','mobile','student','sclass'].forEach(function(id){
+    document.getElementById(id).addEventListener('input',function(){
+      document.getElementById('f-'+id).classList.remove('invalid');
+    });
+  });
+})();
 </script>
 </body>
 </html>
