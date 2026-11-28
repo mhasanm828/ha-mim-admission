@@ -9,7 +9,7 @@ export default function Footer() {
         <Link href="/success">সাফল্য</Link>
         <Link href="/results">রেজাল্ট</Link>
         <Link href="/admission">ভর্তির তথ্য</Link>
-        <Link href="/#contact">যোগাযোগ</Link>
+        <Link href="/contact">যোগাযোগ</Link>
       </div>
       <div className="foot-phones">
         <a href={`tel:${PHONE_MAIN_TEL}`}>{PHONE_MAIN}</a>

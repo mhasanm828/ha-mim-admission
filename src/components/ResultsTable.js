@@ -1,6 +1,7 @@
 import { RESULTS_ROWS } from '../lib/data';
 
-export default function ResultsTable() {
+export default function ResultsTable({ limit, hideSource }) {
+  const rows = typeof limit === 'number' ? RESULTS_ROWS.slice(0, limit) : RESULTS_ROWS;
   return (
     <>
       <div className="results-callout">৯টি পরীক্ষায় ৯ বারই ১০০% পাস</div>
@@ -16,7 +17,7 @@ export default function ResultsTable() {
             </tr>
           </thead>
           <tbody>
-            {RESULTS_ROWS.map((r, i) => (
+            {rows.map((r, i) => (
               <tr key={`${r.year}-${r.exam}-${i}`}>
                 <td>{r.year}</td>
                 <td>{r.exam}</td>
@@ -31,7 +32,7 @@ export default function ResultsTable() {
         </table>
       </div>
       <p className="table-hint">টেবিলটি পুরো দেখতে ডানে স্ক্রল করুন →</p>
-      <p className="source">তথ্যসূত্র: বিদ্যালয়ের প্রসপেক্টাস</p>
+      {!hideSource && <p className="source">তথ্যসূত্র: বিদ্যালয়ের প্রসপেক্টাস</p>}
     </>
   );
 }

@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import Slider from '../components/Slider';
 import Facilities from '../components/Facilities';
+import ResultsTable from '../components/ResultsTable';
+import { StudentGrid } from '../components/StudentGrid';
 import {
   SCHOOL_NAME,
   MOTTO,
@@ -8,13 +10,10 @@ import {
   FAQS,
   PHONE_MAIN,
   PHONE_MAIN_TEL,
-  PHONE_2,
-  PHONE_3,
   ADDRESS,
-  SITE_URL,
-  MAP_URL,
   WA_URL,
   asset,
+  students,
 } from '../lib/data';
 
 export const metadata = {
@@ -24,6 +23,8 @@ export const metadata = {
 };
 
 export default function HomePage() {
+  const latest = students.notre_dame_st_joseph_2026;
+
   return (
     <>
       <section className="hero">
@@ -36,14 +37,19 @@ export default function HomePage() {
         <p className="hero-date">
           ভর্তির শেষ তারিখ: <b>{LAST_DATE}</b>
         </p>
+        <p className="hero-info">প্লে থেকে দ্বাদশ শ্রেণী পর্যন্ত ভর্তি চলছে — সরাসরি প্রতিষ্ঠানে গিয়ে ভর্তি হতে হবে।</p>
         <div className="hero-btns">
-          <a className="btn btn-red" href={`tel:${PHONE_MAIN_TEL}`}>
-            📞 কল করুন: {PHONE_MAIN}
-          </a>
-          <a className="btn btn-wa" href={WA_URL} target="_blank" rel="noopener">
-            WhatsApp করুন
-          </a>
+          <Link className="btn btn-blue" href="/success">
+            সাফল্য দেখুন →
+          </Link>
+          <Link className="btn btn-red" href="/admission">
+            ভর্তি চলছে
+          </Link>
         </div>
+        <p className="hero-call">
+          অথবা কল করুন:{' '}
+          <a href={`tel:${PHONE_MAIN_TEL}`}>{PHONE_MAIN}</a>
+        </p>
       </section>
 
       <section className="slider-sec">
@@ -73,6 +79,40 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="block fade-in" id="results-teaser">
+        <div className="wrap">
+          <h2 className="sec-title">বিগত বছরের সাফল্য</h2>
+          <p className="sec-sub">২০২১–২০২৫: প্রতি বছর ১০০% পাস</p>
+          <ResultsTable limit={3} hideSource />
+          <p className="teaser-more">
+            <Link className="btn btn-blue" href="/results">
+              বিস্তারিত দেখুন →
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="success fade-in" id="success-teaser">
+        <div className="wrap">
+          <h2>{latest.section_title}</h2>
+          <p className="sec-note">সর্বশেষ সাফল্য — ২০২৬-২৭ শিক্ষাবর্ষ</p>
+          <div className="badge-wrap">
+            <span className="count-badge">০৮ জন শিক্ষার্থী</span>
+          </div>
+          {latest.groups.map((g) => (
+            <div key={g.group}>
+              <h3 className="subhead">{g.group}</h3>
+              <StudentGrid students={g.students.slice(0, 3)} />
+            </div>
+          ))}
+          <p className="teaser-more">
+            <Link className="btn btn-blue" href="/success">
+              সব সাফল্য দেখুন →
+            </Link>
+          </p>
+        </div>
+      </section>
+
       <section className="admit-teaser fade-in">
         <div className="wrap">
           <h2 className="sec-title">ভর্তির তথ্য — ২০২৭ শিক্ষাবর্ষ</h2>
@@ -84,7 +124,7 @@ export default function HomePage() {
           </p>
           <div className="teaser-btns">
             <Link className="btn btn-red" href="/admission">
-              ভর্তির তথ্য দেখুন →
+              বিস্তারিত দেখুন →
             </Link>
             <Link className="btn btn-wa" href="/apply">
               ✎ আবেদন করুন
@@ -116,33 +156,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="contact fade-in" id="contact">
+      <section className="contact-strip fade-in">
         <div className="wrap">
-          <h2>যোগাযোগ</h2>
-          <p>
-            {ADDRESS}
-            <br />
-            <a className="tel" href={`tel:${PHONE_MAIN_TEL}`}>
-              {PHONE_MAIN}
-            </a>
-            &nbsp;•&nbsp; <a className="tel" href="tel:+8801757614106">{PHONE_2}</a>
-            &nbsp;•&nbsp; <a className="tel" href="tel:+8801741626047">{PHONE_3}</a>
-            <br />
-            <a className="site-link" href={SITE_URL} target="_blank" rel="noopener">
-              www.lhmrschoolandcollege.edu.bd
-            </a>
-          </p>
-          <div className="btns">
-            <a className="btn btn-red" href={`tel:${PHONE_MAIN_TEL}`}>
-              📞 কল করুন
-            </a>
-            <a className="btn btn-wa" href={WA_URL} target="_blank" rel="noopener">
-              WhatsApp করুন
-            </a>
-            <a className="btn btn-white" href={MAP_URL} target="_blank" rel="noopener">
-              🗺️ ম্যাপে দেখুন
-            </a>
+          <div>
+            <h2>যোগাযোগ</h2>
+            <p>
+              {ADDRESS}
+              <br />
+              <a href={`tel:${PHONE_MAIN_TEL}`}>{PHONE_MAIN}</a>
+            </p>
           </div>
+          <Link className="btn btn-white" href="/contact">
+            যোগাযোগ →
+          </Link>
         </div>
       </section>
     </>
