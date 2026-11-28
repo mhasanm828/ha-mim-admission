@@ -1,0 +1,1 @@
+{"dependencies":{"next":"^15.5.29","react":"^19.3.1","react-dom":"^19.3.1"},"description":"লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ — ২০২৭ শিক্ষাবর্ষে ভর্তি","name":"ha-mim-admission","private":true,"scripts":{"build":"next build","dev":"next dev","start":"next start"},"version":"4.0.0"}
