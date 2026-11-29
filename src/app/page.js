@@ -6,7 +6,6 @@ import { StudentGrid } from '../components/StudentGrid';
 import {
   SCHOOL_NAME,
   MOTTO,
-  LAST_DATE,
   FAQS,
   PHONE_MAIN,
   PHONE_MAIN_TEL,
@@ -21,7 +20,7 @@ import {
 export const metadata = {
   title: 'লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ — ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে',
   description:
-    'লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ, লালমোহন, ভোলা। ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে — প্লে থেকে দ্বাদশ শ্রেণী পর্যন্ত। ভর্তির শেষ তারিখ ২০ ডিসেম্বর ২০২৬। SSC ২০২৬: ১০০% পাস, ২৫ জন A+। HSC ২০২৬: ভোলা জেলায় ১ম।',
+    'লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ, লালমোহন, ভোলা। ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে — প্লে থেকে দ্বাদশ শ্রেণী পর্যন্ত। SSC ২০২৬: ১০০% পাস, ২৫ জন A+। HSC ২০২৬: ভোলা জেলায় ১ম।',
 };
 
 export default function HomePage() {
@@ -36,9 +35,6 @@ export default function HomePage() {
         <div>
           <span className="badge">২০২৭ শিক্ষাবর্ষে ভর্তি চলছে</span>
         </div>
-        <p className="hero-date">
-          ভর্তির শেষ তারিখ: <b>{LAST_DATE}</b>
-        </p>
         <p className="hero-info">প্লে থেকে দ্বাদশ শ্রেণী পর্যন্ত ভর্তি চলছে — সরাসরি প্রতিষ্ঠানে গিয়ে ভর্তি হতে হবে।</p>
         <div className="hero-btns">
           <Link className="btn btn-blue" href="/success">
@@ -139,11 +135,6 @@ export default function HomePage() {
         <div className="wrap">
           <h2 className="sec-title">ভর্তির তথ্য — ২০২৭ শিক্ষাবর্ষ</h2>
           <p className="sec-sub">প্লে থেকে দ্বাদশ শ্রেণী পর্যন্ত ভর্তি চলছে।</p>
-          <p>
-            <span className="last-date">
-              ভর্তির শেষ তারিখ: <b>{LAST_DATE}</b>
-            </span>
-          </p>
           <div className="teaser-btns">
             <Link className="btn btn-red" href="/admission">
               বিস্তারিত দেখুন →

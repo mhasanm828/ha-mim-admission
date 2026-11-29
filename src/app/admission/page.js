@@ -1,11 +1,11 @@
 import Link from 'next/link';
 import Facilities from '../../components/Facilities';
-import { LAST_DATE, DOCUMENTS, STEPS, PHONE_MAIN, PHONE_MAIN_TEL } from '../../lib/data';
+import { DOCUMENTS, STEPS, PHONE_MAIN, PHONE_MAIN_TEL } from '../../lib/data';
 
 export const metadata = {
   title: 'ভর্তির তথ্য — ২০২৭ শিক্ষাবর্ষ | লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ',
   description:
-    '২০২৭ শিক্ষাবর্ষে ভর্তি চলছে — প্লে থেকে দ্বাদশ শ্রেণী পর্যন্ত। ভর্তির শেষ তারিখ ২০ ডিসেম্বর ২০২৬। সরাসরি প্রতিষ্ঠানে গিয়ে ভর্তি হতে হবে। কাগজপত্র ও প্রক্রিয়া দেখুন।',
+    '২০২৭ শিক্ষাবর্ষে ভর্তি চলছে — প্লে থেকে দ্বাদশ শ্রেণী পর্যন্ত। ইংলিশ ভার্সন: প্লে থেকে তৃতীয় শ্রেণি পর্যন্ত। সরাসরি প্রতিষ্ঠানে গিয়ে ভর্তি হতে হবে। কাগজপত্র ও প্রক্রিয়া দেখুন।',
 };
 
 export default function AdmissionPage() {
@@ -14,12 +14,8 @@ export default function AdmissionPage() {
       <div className="wrap">
         <h2 className="sec-title">ভর্তির তথ্য — ২০২৭ শিক্ষাবর্ষ</h2>
         <p className="sec-sub">প্লে থেকে দ্বাদশ শ্রেণী পর্যন্ত ভর্তি চলছে।</p>
+        <p className="sec-sub">ইংলিশ ভার্সন: প্লে থেকে তৃতীয় শ্রেণি পর্যন্ত।</p>
         <div className="admit-box">
-          <p>
-            <span className="last-date">
-              ভর্তির শেষ তারিখ: <b>{LAST_DATE}</b>
-            </span>
-          </p>
           <h3 className="box-sub">ভর্তি প্রক্রিয়া</h3>
           <ol className="steps">
             {STEPS.map((s, i) => (

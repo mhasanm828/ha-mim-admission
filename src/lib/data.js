@@ -16,7 +16,8 @@ export const SITE_URL = 'https://www.lhmrschoolandcollege.edu.bd';
 export const MAP_URL =
   'https://www.google.com/maps/search/?api=1&query=Lalmohan+Ha-Mim+Residential+School+and+College+Lalmohan+Bhola';
 export const FB_URL = 'https://www.facebook.com/Lalmohan.Hamim.school';
-export const LAST_DATE = '২০ ডিসেম্বর ২০২৬';
+// ভর্তির শেষ তারিখ এখনো ঘোষণা করা হয়নি (২৯ নভ ২০২৬ সংশোধন) — তাই সাইটে
+// কোনো শেষ তারিখ দেখানো হয় না। ঘোষণা হলে এখানে যোগ করা হবে।
 
 export const students = studentsData;
 
@@ -49,7 +50,7 @@ export const FAQS = [
   },
   { q: 'ভর্তি ফি কত?', a: 'ফি ও বিস্তারিত জানতে কল করুন — ফোনেই জানানো হয়।' },
   { q: 'কোন কোন শ্রেণিতে ভর্তি নেওয়া হচ্ছে?', a: 'প্লে থেকে দ্বাদশ শ্রেণী পর্যন্ত ভর্তি চলছে।' },
-  { q: 'ভর্তির শেষ তারিখ কবে?', a: 'ভর্তির শেষ তারিখ ২০ ডিসেম্বর ২০২৬।' },
+  { q: 'ভর্তির শেষ তারিখ কবে?', a: 'ভর্তির শেষ তারিখ এখনো ঘোষণা করা হয়নি। বিস্তারিত জানতে কল করুন ০১৭৩৬-২৭৪১৮০।' },
   {
     q: 'ভর্তি প্রক্রিয়া কেমন?',
     a: 'সরাসরি প্রতিষ্ঠানে গিয়ে ভর্তি হতে হবে। প্রথমে অনলাইনে ফরম পূরণ করুন অথবা কল করুন, তারপর প্রয়োজনীয় কাগজপত্র নিয়ে প্রতিষ্ঠানে আসুন।',
