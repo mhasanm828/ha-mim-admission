@@ -2,9 +2,9 @@ import Link from 'next/link';
 import { ADDRESS, PHONE_MAIN, PHONE_MAIN_TEL, PHONE_2, PHONE_3, SITE_URL, MAP_URL, WA_URL, FB_URL, EIIN_CODE, SCHOOL_CODE, COLLEGE_CODE } from '../../lib/data';
 
 export const metadata = {
-  title: 'যোগাযোগ | লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ',
+  title: 'যোগাযোগ | লালমোহন হা-মীম রেসিডেন্সিয়াল স্কুল এন্ড কলেজ',
   description:
-    'লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ, লালমোহন, ভোলা। ঠিকানা: ৮নং ওয়ার্ড, লালমোহন পৌরসভা, লালমোহন, ভোলা। ফোন: ০১৭৩৬-২৭৪১৮০।',
+    'লালমোহন হা-মীম রেসিডেন্সিয়াল স্কুল এন্ড কলেজ, লালমোহন, ভোলা। ঠিকানা: ৮নং ওয়ার্ড, লালমোহন পৌরসভা, লালমোহন, ভোলা। ফোন: ০১৭৩৬-২৭৪১৮০।',
 };
 
 // Map embed via a search query for the school name — no coordinates invented.
@@ -67,7 +67,7 @@ export default function ContactPage() {
         <h3 className="subhead">ম্যাপে স্কুলের অবস্থান</h3>
         <div className="map-wrap">
           <iframe
-            title="লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ — গুগল ম্যাপ"
+            title="লালমোহন হা-মীম রেসিডেন্সিয়াল স্কুল এন্ড কলেজ — গুগল ম্যাপ"
             src={MAP_EMBED}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"

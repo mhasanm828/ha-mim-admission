@@ -4,7 +4,7 @@ import studentsData from '../../students.json';
 export const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 export const asset = (p) => `${basePath}${p}`;
 
-export const SCHOOL_NAME = 'লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ';
+export const SCHOOL_NAME = 'লালমোহন হা-মীম রেসিডেন্সিয়াল স্কুল এন্ড কলেজ';
 export const MOTTO = '“শিক্ষা নিয়ে গড়ব দেশ, এগিয়ে যাবে বাংলাদেশ”';
 export const PHONE_MAIN = '01736-274180';
 export const PHONE_MAIN_TEL = '+8801736274180';

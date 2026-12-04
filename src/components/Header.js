@@ -43,7 +43,7 @@ export default function Header() {
         <Link href="/" aria-label="হোম">
           <img className="logo-sm" src={asset('/assets/logo.jpg')} alt="হা-মীম স্কুল লোগো" />
         </Link>
-        <div className="school-name">লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ</div>
+        <div className="school-name">লালমোহন হা-মীম রেসিডেন্সিয়াল স্কুল এন্ড কলেজ</div>
         <a className="btn-call" href="tel:+8801736274180">
           📞 কল করুন
         </a>
@@ -80,7 +80,7 @@ export default function Header() {
       <aside className={`drawer${open ? ' open' : ''}`} aria-label="মোবাইল মেনু" aria-hidden={!open}>
         <div className="drawer-head">
           <img src={asset('/assets/logo.jpg')} alt="হা-মীম স্কুল লোগো" />
-          <span>লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ</span>
+          <span>লালমোহন হা-মীম রেসিডেন্সিয়াল স্কুল এন্ড কলেজ</span>
           <button
             className="drawer-close"
             type="button"

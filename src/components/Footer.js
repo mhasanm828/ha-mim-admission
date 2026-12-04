@@ -20,7 +20,7 @@ export default function Footer() {
         Facebook পেজ
       </a>
       <div className="foot-line">
-        লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ &nbsp;•&nbsp; EIIN: 130678 &nbsp;•&nbsp;
+        লালমোহন হা-মীম রেসিডেন্সিয়াল স্কুল এন্ড কলেজ &nbsp;•&nbsp; EIIN: 130678 &nbsp;•&nbsp;
         প্রতিষ্ঠিত ২০০৫
       </div>
     </footer>

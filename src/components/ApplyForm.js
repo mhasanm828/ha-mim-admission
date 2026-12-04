@@ -23,7 +23,7 @@ export default function ApplyForm() {
     setInvalid(bad);
     if (Object.keys(bad).length > 0) return;
     const lines = [
-      'ভর্তির আবেদন — লালমোহন হা-মীম রেসিডেনসিয়াল স্কুল এন্ড কলেজ',
+      'ভর্তির আবেদন — লালমোহন হা-মীম রেসিডেন্সিয়াল স্কুল এন্ড কলেজ',
       `অভিভাবকের নাম: ${guardian.trim()}`,
       `মোবাইল: ${mob}`,
       `শিক্ষার্থীর নাম: ${student.trim()}`,
